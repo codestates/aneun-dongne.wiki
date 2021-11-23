@@ -9,7 +9,7 @@
    * [DB schema](https://github.com/codestates/tenten/wiki/DB-schema)
    * [Prototype](https://github.com/codestates/tenten/wiki/Prototype)
    * [API](https://github.com/codestates/tenten/wiki/API)  
-   * [API](https://github.com/codestates/tenten/wiki/Architecture-Diagram)
+   * [Architecture Diagram](https://github.com/codestates/tenten/wiki/Architecture-Diagram)
 
 
 * 기술 레퍼런스
