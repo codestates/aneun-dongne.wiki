@@ -7,9 +7,7 @@
 * 기획
    * [Requirements]
    * [DB schema]
-   * [Prototype]
+   * [Prototype](https://github.com/codestates/tenten/wiki/Prototype)
    * [API]
-   * [FlowChart]
-
 
 * 기술 레퍼런스
