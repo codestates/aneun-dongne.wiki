@@ -7,7 +7,7 @@
 * 기획
    * [Requirements]
    * [DB schema]
-   * [Wireframe]
+   * [Prototype]
    * [API]
    * [FlowChart]
 
