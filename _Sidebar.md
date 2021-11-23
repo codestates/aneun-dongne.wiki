@@ -2,7 +2,7 @@
 
 * 팀
    * [Worklog](https://github.com/codestates/tenten/wiki/Team-Members)
-   * [Team Rule]
+   * [Team Rule](https://github.com/codestates/tenten/wiki/Team-rules)
 
 * 기획
    * [Requirements]
