@@ -1,7 +1,7 @@
 * [홈](https://github.com/codestates/tenten/wiki)
 
 * 팀
-   * [Worklog]
+   * [Worklog](https://github.com/codestates/tenten/wiki/Team-Members)
    * [Team Rule]
 
 * 기획
