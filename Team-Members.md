@@ -32,7 +32,7 @@ Contribution :
 <summary> 류준열 </summary>
 <div markdown="1">       
 
-Github ID : []()  
+Github ID : [ryu9663](https://github.com/ryu9663)  
 Position : Front-End  
 Stack :  react, redux, react-router, styled-components, axios, javascript
 
