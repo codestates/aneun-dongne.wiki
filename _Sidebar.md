@@ -8,6 +8,6 @@
    * [Requirements](https://github.com/codestates/tenten/wiki/Requirements)
    * [DB schema](https://github.com/codestates/tenten/wiki/DB-schema)
    * [Prototype](https://github.com/codestates/tenten/wiki/Prototype)
-   * [API]
+   * [API](https://github.com/codestates/tenten/wiki/API)
 
 * 기술 레퍼런스
