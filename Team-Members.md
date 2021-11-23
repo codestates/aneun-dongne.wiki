@@ -1,0 +1,54 @@
+# 팀 이름 : 
+> 
+
+
+# 팀 멤버
+
+<details>
+<summary> 윤해영 [Team Leader]</summary>
+<div markdown="1">       
+
+Github ID :  <br>
+Position : Full Stack  
+Stack :  
+Contribution :  react, redux, react-router, styled-components, axios, javascript, node.js, express, jwt, sequelize, mysql, axios, oauth2.0, s3, ec2, rds
+
+</div>
+</details>
+
+<details>
+<summary> 남경화</summary>
+<div markdown="1">       
+
+Github ID : []()     
+Position : Front-End  
+Stack : react, redux, react-router, styled-components, axios, javascript  
+Contribution :  
+
+</div>
+</details>
+
+<details>
+<summary> 류준열 </summary>
+<div markdown="1">       
+
+Github ID : []()  
+Position : Front-End  
+Stack :  react, redux, react-router, styled-components, axios, javascript
+
+Contribution :  
+
+</div>
+</details>
+
+<details>
+<summary> 손승이</summary>
+<div markdown="1">       
+
+Github ID : [tmddl0807](https://github.com/tmddl0807)  
+Position : Back-End  
+Stack :  node.js, express, jwt, sequelize, mysql, axios, oauth2.0, s3, ec2, rds
+Contribution :  
+
+</div>
+</details>
