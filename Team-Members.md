@@ -5,10 +5,10 @@
 # 팀 멤버
 
 <details>
-<summary> 윤해영 [Team Leader]</summary>
+<summary> 윤해용 [Team Leader]</summary>
 <div markdown="1">       
 
-Github ID :  <br>
+Github ID :  [haeyong9701](https://github.com/haeyong9701)
 Position : Full Stack  
 Stack :  
 Contribution :  react, redux, react-router, styled-components, axios, javascript, node.js, express, jwt, sequelize, mysql, axios, oauth2.0, s3, ec2, rds
