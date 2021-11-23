@@ -29,3 +29,35 @@
 ### 관광지 세부정보페이지
 ![관광지 세부정보페이지](https://user-images.githubusercontent.com/72595163/143037513-381572b5-dfce-4bc4-bcbc-472dddaec5b8.png)
 
+## 모바일
+
+### 메인페이지(모바일)
+![메인페이지(모바일)](https://user-images.githubusercontent.com/72595163/143038503-f34bd96d-7b5a-4cdb-8d98-3200885a978b.png)
+
+### 로그인 모달창(모바일)
+![로그인 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143039715-fc8cc6ad-3d9c-4d2e-b9b3-8c6a02f20463.png)
+
+### 회원가입 모달창(모바일)
+![회원가입 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143039790-daba5f9d-f536-4cfc-8973-9fafb04e26ed.png)
+
+### 마이페이지-프로필수정(모바일)
+![마이페이지 -프로필수정(모바일)](https://user-images.githubusercontent.com/72595163/143039876-91a4ae6b-c1d9-45f3-8c8c-932c627f799e.png)
+
+### 내가 좋아요한 관광지(모바일)
+![내가 좋아요한 관광지(모바일)](https://user-images.githubusercontent.com/72595163/143039969-9acc9bfa-7306-49b1-9aa2-d4bdf0710425.png)
+
+### 내가 쓴 리뷰(모바일)
+![내가 쓴 리뷰(모바일)](https://user-images.githubusercontent.com/72595163/143040053-28800cd8-b7ae-48d4-8288-afd921fbb1b0.png)
+
+### 관광지페이지(모바일)
+![관광지페이지(모바일)](https://user-images.githubusercontent.com/72595163/143040129-8489a8c4-a647-4643-92c5-0dc02b715424.png)
+
+
+
+
+### 홈화면-로그인 전(모바일)
+![홈화면-로그인 전(모바일)](https://user-images.githubusercontent.com/72595163/143038994-4a5a1076-c708-4c6c-b6a6-a7a6a0da9c63.png)
+
+### 홈화면-로그인 후(모바일)
+![홈화면-로그인 후(모바일)](https://user-images.githubusercontent.com/72595163/143039079-0b2378d8-3868-4345-8069-8691323237c9.png)
+
