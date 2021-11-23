@@ -5,7 +5,7 @@
    * [Team Rule](https://github.com/codestates/tenten/wiki/Team-rules)
 
 * 기획
-   * [Requirements]
+   * [Requirements](https://github.com/codestates/tenten/wiki/Requirements)
    * [DB schema]
    * [Prototype](https://github.com/codestates/tenten/wiki/Prototype)
    * [API]
