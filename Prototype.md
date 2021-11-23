@@ -40,6 +40,12 @@
 ### 회원가입 모달창(모바일)
 ![회원가입 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143039790-daba5f9d-f536-4cfc-8973-9fafb04e26ed.png)
 
+### 홈화면-로그인 전(모바일)
+![홈화면-로그인 전(모바일)](https://user-images.githubusercontent.com/72595163/143038994-4a5a1076-c708-4c6c-b6a6-a7a6a0da9c63.png)
+
+### 홈화면-로그인 후(모바일)
+![홈화면-로그인 후(모바일)](https://user-images.githubusercontent.com/72595163/143040805-1e1b8e46-0dbd-4418-ae77-642d8b584ca7.png)
+
 ### 마이페이지-프로필수정(모바일)
 ![마이페이지 -프로필수정(모바일)](https://user-images.githubusercontent.com/72595163/143039876-91a4ae6b-c1d9-45f3-8c8c-932c627f799e.png)
 
@@ -51,13 +57,3 @@
 
 ### 관광지페이지(모바일)
 ![관광지페이지(모바일)](https://user-images.githubusercontent.com/72595163/143040129-8489a8c4-a647-4643-92c5-0dc02b715424.png)
-
-
-
-
-### 홈화면-로그인 전(모바일)
-![홈화면-로그인 전(모바일)](https://user-images.githubusercontent.com/72595163/143038994-4a5a1076-c708-4c6c-b6a6-a7a6a0da9c63.png)
-
-### 홈화면-로그인 후(모바일)
-![홈화면-로그인 후(모바일)](https://user-images.githubusercontent.com/72595163/143039079-0b2378d8-3868-4345-8069-8691323237c9.png)
-
