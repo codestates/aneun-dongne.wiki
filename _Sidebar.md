@@ -6,7 +6,7 @@
 
 * 기획
    * [Requirements](https://github.com/codestates/tenten/wiki/Requirements)
-   * [DB schema]
+   * [DB schema](https://github.com/codestates/tenten/wiki/DB-schema)
    * [Prototype](https://github.com/codestates/tenten/wiki/Prototype)
    * [API]
 
