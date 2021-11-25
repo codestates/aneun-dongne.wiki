@@ -1,7 +1,10 @@
 # Prototype
 [프로토타입 링크](https://www.figma.com/file/jDF0JU7yNritvz43jHq3Z7/tenten-team-library?node-id=0%3A1)
 
-## 데스크탑
+<details>
+<summary>데스크탑</summary>
+<div markdown="1"> 
+ 
 ### 메인페이지
 ![메인 페이지](https://user-images.githubusercontent.com/72595163/143035947-6adc0b2e-0aa2-4247-9af7-769975fbdeeb.png)
 
@@ -29,7 +32,14 @@
 ### 관광지 세부정보페이지
 ![관광지 세부정보페이지](https://user-images.githubusercontent.com/72595163/143037513-381572b5-dfce-4bc4-bcbc-472dddaec5b8.png)
 
-## 모바일
+</div>
+</details>
+
+
+<details>
+<summary>모바일</summary>
+<div markdown="1"> 
+
 
 ### 메인페이지(모바일)
 ![메인페이지(모바일)](https://user-images.githubusercontent.com/72595163/143038503-f34bd96d-7b5a-4cdb-8d98-3200885a978b.png)
@@ -57,3 +67,7 @@
 
 ### 관광지페이지(모바일)
 ![관광지페이지(모바일)](https://user-images.githubusercontent.com/72595163/143040129-8489a8c4-a647-4643-92c5-0dc02b715424.png)
+
+</div>
+</details>
+
