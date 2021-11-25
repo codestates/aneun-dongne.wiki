@@ -78,9 +78,7 @@ kebab-case (케밥 케이스) - 하이픈으로 단어를 연결하는 표기법
 (ex: <div className="sign-up>, <div className="container-box">)
 
 ### Directory & File 이름
-Pascal-case ( ex: 1. ClientSide
-
-            2. ServerSignOut)
+Pascal-case ( ex: 1. ClientSide. 2. ServerSignOut)
 
 ### Node & npm 버전 통일
 Node v16.13.0
