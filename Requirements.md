@@ -1,2 +1,6 @@
-Requirements
-베이미니엄,어드밴스,나이트메어정하기
+## Bare minimum requirements
+* 회원가입 : 유효성 검사 (이메일, 비밀번호)
+
+## Advanced
+
+## Nightmare
