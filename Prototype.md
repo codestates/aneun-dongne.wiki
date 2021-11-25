@@ -42,7 +42,9 @@
 
 
 ## 메인페이지(모바일)
-![메인페이지(모바일)](https://user-images.githubusercontent.com/72595163/143452846-a2b3f9ef-5025-4669-af05-af10b36982af.png)
+
+
+![메인페이지(모바일)](https://user-images.githubusercontent.com/72595163/143453497-3ec3cbbf-526c-4927-817f-bcf1a67a854f.png)
 
 ## 로그인 모달창(모바일)
 ![로그인 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143452842-7c82b0f0-1edc-4da0-8d6b-e6528e25ac8e.png)
