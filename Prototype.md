@@ -6,7 +6,7 @@
 <div markdown="1"> 
  
 ## 메인페이지
-![메인 페이지](https://user-images.githubusercontent.com/72595163/143451351-1b901597-0486-446b-a87c-a5938894e4d3.png)
+![메인 페이지](https://user-images.githubusercontent.com/72595163/143453744-a25141e8-3b7b-4d9f-892b-3bd628048cf9.png)
 
 ## 로그인 모달창
 ![로그인 모달창](https://user-images.githubusercontent.com/72595163/143451329-0e047ea8-faf4-4f15-af17-e089508dfe7d.png)
