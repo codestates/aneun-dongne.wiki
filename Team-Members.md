@@ -10,8 +10,8 @@
 
 Github ID :  [haeyong9701](https://github.com/haeyong9701) <Br>
 Position : Full Stack  
-Stack :  
-Contribution :  react, redux, react-router, styled-components, axios, javascript, node.js, express, jwt, sequelize, mysql, axios, oauth2.0, s3, ec2, rds
+Stack :  react, redux, react-router, styled-components, axios, javascript, node.js, express, jwt, sequelize, mysql, axios, oauth2.0, s3, ec2, rds
+Contribution : 
 
 </div>
 </details>
