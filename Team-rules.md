@@ -69,9 +69,11 @@
 ( ex: feature-login )
 
 ### 변수 & 함수 이름
-*Camel-case
+* Camel-case
 
-( ex: 1. clientLogin 2. serverSignUp ) *함수 이름: 동사형
+( ex: 1. clientLogin 2. serverSignUp ) 
+
+* 함수 이름: 동사형
 
 ### className Naming Case
 kebab-case (케밥 케이스) - 하이픈으로 단어를 연결하는 표기법
