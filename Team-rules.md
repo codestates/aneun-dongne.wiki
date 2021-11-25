@@ -139,7 +139,7 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 
 
 
-여기부터는 우리입맛에맞게 다시 수정
+
 ----------
 ### Branch 이름 형식
 - master
@@ -159,9 +159,13 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 
 * 함수 이름: 동사형
 
+## 파일 & 생성자 이름 - Pascal-case
+
+* ClientSide
+
 ### className Naming Case
-kebab-case (케밥 케이스) - 하이픈으로 단어를 연결하는 표기법
-(ex: <div className="sign-up>, <div className="container-box">)
+kebab-case (케밥 케이스) - 하이픈으로 단어를 연결하는 표기법  </br>.    
+ex: div className="sign-up"
 
 ### Directory & File 이름
 Pascal-case ( ex: 1. ClientSide. 2. ServerSignOut)
@@ -169,3 +173,4 @@ Pascal-case ( ex: 1. ClientSide. 2. ServerSignOut)
 ### Node & npm 버전 통일
 Node v16.13.0
 NPM v8.10.0
+
