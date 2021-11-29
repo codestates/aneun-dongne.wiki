@@ -49,33 +49,40 @@
 
 
 ## 메인페이지(모바일)
-
-
-![메인페이지(모바일)](https://user-images.githubusercontent.com/72595163/143453497-3ec3cbbf-526c-4927-817f-bcf1a67a854f.png)
+![메인페이지(모바일)](https://user-images.githubusercontent.com/72595163/143855184-a2fafd76-226b-4b60-984d-9d3cbac3468d.png)
 
 ## 로그인 모달창(모바일)
-![로그인 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143452842-7c82b0f0-1edc-4da0-8d6b-e6528e25ac8e.png)
+![로그인 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143855178-ef916978-285a-4259-8852-295c7b9cf982.png)
 
 ## 회원가입 모달창(모바일)
-![회원가입 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143452858-f6b98b6a-bff4-446f-bdf9-cd324563b3d1.png)
+![회원가입 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143855206-90724a73-5afd-4a32-8c46-f32b03a7da8f.png)
 
 ## 홈화면-로그인 전(모바일)
-![홈화면-로그인 전(모바일)](https://user-images.githubusercontent.com/72595163/143452852-f68305c4-7d0c-4e57-b1d3-8942b1ec47dd.png)
+![홈화면-로그인 전(모바일)](https://user-images.githubusercontent.com/72595163/143855195-16047e59-78dd-4027-8c2d-1c87c025c3f1.png)
 
 ## 홈화면-로그인 후(모바일)
-![홈화면-로그인 후(모바일)](https://user-images.githubusercontent.com/72595163/143452854-a8a543d2-d3db-4999-97cf-0bf1993d51a0.png)
+![홈화면-로그인 후(모바일)](https://user-images.githubusercontent.com/72595163/143855200-6448bcf5-0900-446a-9f8d-9fdeec368273.png)
+
+## 현재위치 저장 모달창(모바일)
+![현재위치 저장 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143855193-9e140e44-8352-4d7a-873d-2b0ad3da1860.png)
 
 ## 마이페이지-프로필수정(모바일)
-![마이페이지 -프로필수정(모바일)](https://user-images.githubusercontent.com/72595163/143452844-3560d5b4-11f3-4278-bec6-f5be3468da7e.png)
+![마이페이지 -프로필수정(모바일)](https://user-images.githubusercontent.com/72595163/143855180-c3498346-49d5-48ec-b54b-3259c97fce36.png)
 
 ## 내가 좋아요한 관광지(모바일)
-![내가 좋아요한 관광지(모바일)](https://user-images.githubusercontent.com/72595163/143452835-46136ddd-4817-4fa8-87ba-92c1b7d16903.png)
+![내가 좋아요한 관광지(모바일)](https://user-images.githubusercontent.com/72595163/143855175-6a478934-2aa6-4972-a874-a8be1233d091.png)
 
 ## 내가 쓴 리뷰(모바일)
-![내가 쓴 리뷰(모바일)](https://user-images.githubusercontent.com/72595163/143452831-b8f210dd-738b-4a41-add5-888e67912786.png)
+![내가 쓴 리뷰(모바일)](https://user-images.githubusercontent.com/72595163/143855171-bb299db6-766d-4da5-93e4-fa557c92c94f.png)
+
+## 내가 가본 곳(모바일)
+![내가 가본 곳(모바일)](https://user-images.githubusercontent.com/72595163/143855167-54fcaa30-1f8b-4198-974c-59e86384711a.png)
+
+## 내가 가본 곳 모달창(모바일)
+![내가 가본 곳 모달창(모바일)](https://user-images.githubusercontent.com/72595163/143855160-7d6bc52b-6d00-4bdc-a097-5c04c52ddcd7.png)
 
 ## 관광지페이지(모바일)
-![관광지페이지(모바일)](https://user-images.githubusercontent.com/72595163/143452823-19549347-ee5f-4762-a533-2eea8d6bb73e.png)
+![관광지페이지(모바일)](https://user-images.githubusercontent.com/72595163/143855154-af630923-f0a5-4ca2-82f6-2bd5bf49da0b.png)
 
 </div>
 </details>
