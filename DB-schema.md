@@ -1,5 +1,5 @@
 DB schema
 
-https://dbdiagram.io/d/619d974d02cf5d186b653044
+https://dbdiagram.io/d/61a48f748c901501c0d6dc5b
 
-![스크린샷 2021-11-25 오후 9 02 40](https://user-images.githubusercontent.com/72595163/143438495-b1e09e41-fccb-4d55-b1f3-b5d1e7cba1ea.png)
+![스크린샷 2021-11-29 오후 8 04 10](https://user-images.githubusercontent.com/72595163/143856898-3e1fd442-e83a-4b70-a586-7193e32ad7e8.png)
