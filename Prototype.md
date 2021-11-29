@@ -33,8 +33,7 @@
 ![마이페이지(내가 쓴 리뷰)](https://user-images.githubusercontent.com/72595163/143854590-553e53c9-a898-4315-91fd-70e222165f42.png)
 
 ## 마이페이지(내가 가본 곳)
-![마이페이지(내가 가본 곳)](https://user-images.githubusercontent.com/72595163/143854581-7f9a8188-b485-446c-919d-a0f24a5cbde4.png)
-
+![마이페이지(내가 가본 곳)](https://user-images.githubusercontent.com/72595163/143856330-b9fa53bb-c398-4434-a9ba-2a4694ea5d71.png)
 
 ## 관광지 세부정보페이지
 ![관광지 세부정보페이지](https://user-images.githubusercontent.com/72595163/143854555-8a1f73ff-4f97-4852-a724-6e645cc61095.png)
