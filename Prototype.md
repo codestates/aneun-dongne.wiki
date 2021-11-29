@@ -6,31 +6,38 @@
 <div markdown="1"> 
  
 ## 메인페이지
-![메인 페이지](https://user-images.githubusercontent.com/72595163/143453744-a25141e8-3b7b-4d9f-892b-3bd628048cf9.png)
+![메인 페이지](https://user-images.githubusercontent.com/72595163/143854611-e870e423-5223-4dfa-a775-990713e806a2.png)
 
 ## 로그인 모달창
-![로그인 모달창](https://user-images.githubusercontent.com/72595163/143451329-0e047ea8-faf4-4f15-af17-e089508dfe7d.png)
+![로그인 모달창](https://user-images.githubusercontent.com/72595163/143854576-cc931b88-ebe7-4a17-af59-45a9ccd614ae.png)
 
 ## 회원가입 모달창
-![회원가입 모달창](https://user-images.githubusercontent.com/72595163/143451396-f901c8dd-479b-41d4-bd5f-13b10fa3bcf2.png)
+![회원가입 모달창](https://user-images.githubusercontent.com/72595163/143854649-1ffacef6-a9f7-44e3-9aee-4e228869575a.png)
 
 ## 홈화면(로그인전)
-![홈화면(로그인전)](https://user-images.githubusercontent.com/72595163/143451367-0bef13b9-7c75-40ee-83cf-6369a2625106.png)
+![홈화면(로그인전)](https://user-images.githubusercontent.com/72595163/143854637-69555814-d209-4a67-849a-4fe62626fae2.png)
 
 ## 홈화면(로그인후)
-![홈화면(로그인후)](https://user-images.githubusercontent.com/72595163/143451381-16ae2402-29cb-4f05-a7d4-1ca52e437cc9.png)
+![홈화면(로그인후)](https://user-images.githubusercontent.com/72595163/143854623-8391f4ea-444a-4a4f-83b8-3d0f7f81a5ac.png)
+
+## 현재위치 저장 모달창
+![현재위치 저장 모달창](https://user-images.githubusercontent.com/72595163/143854619-666373c1-0ae3-4553-a058-d197cabe8d8b.png)
 
 ## 마이페이지(프로필 수정 탭)
-![마이페이지(프로필 수정)](https://user-images.githubusercontent.com/72595163/143451907-452c3ffd-305f-4b3f-b759-80e7173b0377.png)
+![마이페이지(프로필 수정)](https://user-images.githubusercontent.com/72595163/143854607-744a4b04-d175-4cae-bc8b-277bdeec880f.png)
 
 ## 마이페이지(좋아요 한 관광지 탭)
-![마이페이지(좋아요 한 관광지)](https://user-images.githubusercontent.com/72595163/143451895-778be767-2b5c-4e8f-90ec-7aefccc1dc0e.png)
+![마이페이지(좋아요 한 관광지)](https://user-images.githubusercontent.com/72595163/143854595-d2db8352-763b-4e96-8697-6ca250d29160.png)
 
 ## 마이페이지(내가 쓴 리뷰 탭)
-![마이페이지(내가 쓴 리뷰)](https://user-images.githubusercontent.com/72595163/143451884-efb9f1f8-7648-47e0-86c5-ff10014a43af.png)
+![마이페이지(내가 쓴 리뷰)](https://user-images.githubusercontent.com/72595163/143854590-553e53c9-a898-4315-91fd-70e222165f42.png)
+
+## 마이페이지(내가 가본 곳)
+![마이페이지(내가 가본 곳)](https://user-images.githubusercontent.com/72595163/143854581-7f9a8188-b485-446c-919d-a0f24a5cbde4.png)
+
 
 ## 관광지 세부정보페이지
-![관광지 세부정보페이지](https://user-images.githubusercontent.com/72595163/143452022-aaae9a44-0996-40e8-8399-ce97f75928fa.png)
+![관광지 세부정보페이지](https://user-images.githubusercontent.com/72595163/143854555-8a1f73ff-4f97-4852-a724-6e645cc61095.png)
 
 </div>
 </details>
