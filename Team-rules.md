@@ -146,19 +146,9 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 - 지금 같이 많은 것들을 맞춰갈수록 우리는 의사사통으로 인해 발생하는 비용을 줄이는 것이라고 생각하기
 
 
-----------
-### Branch 이름 형식
-- master
 
-- dev
 
-- feature-기능 구현할 이름
-
-- branch 이름 / 컴포넌트 이름
-
-( ex: feature-login )
-
-### 변수 & 함수 이름
+## 변수 & 함수 이름
 * Camel-case
 
 ( ex: 1. clientLogin 2. serverSignUp ) 
@@ -169,14 +159,14 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 
 * ClientSide
 
-### className Naming Case
+* className Naming Case
 kebab-case (케밥 케이스) - 하이픈으로 단어를 연결하는 표기법  </br>.    
 ex: div className="sign-up"
 
-### Directory & File 이름
+* Directory & File 이름
 Pascal-case ( ex: 1. ClientSide. 2. ServerSignOut)
 
-### Node & npm 버전 통일
+* Node & npm 버전 통일
 Node v16.13.0
 NPM v8.10.0
 
