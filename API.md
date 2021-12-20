@@ -1,2 +1,2 @@
 API  
-https://tmddl0807.gitbook.io/tenten/
+https://app.gitbook.com/s/VmiVLpx8kaiB7Mb0xbsR/
