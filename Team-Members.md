@@ -43,7 +43,7 @@ Contribution :
 Github ID : [ryu9663](https://github.com/ryu9663) <Br>
 Blog : https://wnsdufdl.tistory.com/ <Br>
 Position : Front-End  <Br>
-Stack :  react, redux, react-router, styled-components, axios, javascript <Br>
+Stack :  react, recoil, react-router, styled-components, axios, javascript <Br>
 
 Contribution :  
 1. 카카오 맵을 이용하여 사용자가 원하는 장소의 위치 표시
